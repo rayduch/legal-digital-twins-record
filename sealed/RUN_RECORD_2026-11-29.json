@@ -1,0 +1,138 @@
+{
+ "batch": "December 2026 sitting, batch 5, part 1 (Crowther 25-183, Wassily 25-842, Jouppi 25-246); Viramontes v. Cook County 25-238 (consolidated with Grant v. Higgins 25-566) follows as part 2 when its run folder is delivered",
+ "status": "RUN ON 2026-11-28, FILED ON FANTASYSCOTUS 2026-11-29 BEFORE ARGUMENT (30 NOVEMBER - 1 DECEMBER 2026), SCORED",
+ "runs": {
+  "25-183": {
+   "run_id": "20261128T234131Z_crowther_opus55_claude",
+   "started_utc": "2026-11-28T23:41:31.234506Z",
+   "batch_submitted_utc": "2026-11-28T23:44:38.325461+00:00",
+   "batch_collected_utc": "2026-11-28T23:47:32.747399Z",
+   "batch_id": "msgbatch_01BQ7uxT3cQpCk86SemESwvN",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-183_Crowther.md",
+    "sha256": "3ad353ad56f3252ff1f45f4ee121fe91ce4856087508f43d0c5dc08bfad7d18d",
+    "approved_file_sha256": "a50170a25be328f3dd684fae5cce028e8e82d4f3a268526794dc45854dd58e3d",
+    "note": "The approved file in Dropbox carries a five-line RStudio export header (YAML block) added when the draft was opened for review; the harness reads the title from the first line, so the run used the file with those five lines removed. The approved file minus its first five lines hashes to packet.sha256; the published packet is that exact input."
+   },
+   "run_files_sha256": {
+    "run_log_json": "02fef75d0826f5de5871378a84fada4085dfcd030c1c6658c294d0db30322469",
+    "provider_results_jsonl": "31ad9e43df754fd434de59a904cd8bb40c995aa187d9fe762d42f3beb07fabd3",
+    "forecast_table_csv": "2e8138730ea5e4143c8ae4c3663370486e0b2ba79a684a3345730b64cee4040a",
+    "artifact_sha256_json": "d1ecc698beb3a01f7e138d41de50c9b33edf8008036b0c0371d2ecae6d18b0eb"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-11-29T19:31Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/)",
+   "fantasyscotus_crowd_at_filing": "Affirm 6-3"
+  },
+  "25-842": {
+   "run_id": "20261128T234200Z_wassily_opus55_claude",
+   "started_utc": "2026-11-28T23:42:00.659079Z",
+   "batch_submitted_utc": "2026-11-28T23:44:39.193924+00:00",
+   "batch_collected_utc": "2026-11-28T23:47:34.094193Z",
+   "batch_id": "msgbatch_01Rg9kpgQJaYJpPsv3arWf3v",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-842_Wassily.md",
+    "sha256": "5d39f76e8c95806edc92d359b2e3d9f9b4f9f2c760cb68b89265aaa164eb245b",
+    "approved_file_sha256": "3616567b45a75f234d4ac49447f3aa06506d5a6ff1a18e1836e83d937f60ad3e",
+    "note": "The approved file in Dropbox carries a five-line RStudio export header (YAML block) added when the draft was opened for review; the harness reads the title from the first line, so the run used the file with those five lines removed. The approved file minus its first five lines hashes to packet.sha256; the published packet is that exact input."
+   },
+   "run_files_sha256": {
+    "run_log_json": "552b1cec03facd8a2bb6dd8a0e40503ba2380f5f4d8bb7db950df4b7255c25a1",
+    "provider_results_jsonl": "15509ca75af8a9c8d4795b9bbb57a4abdfb69abf71f7bf13b8f4ffd7c3d7d0e0",
+    "forecast_table_csv": "8c9b76549941816f2693d00d908a583e2013d170ee179787a4b1c34e85c220e5",
+    "artifact_sha256_json": "8b7a6288e4d717d235fb65f53c0524fee1a51ffd2b60ed7f7e16576fb9a76d87"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-11-29T19:35Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/)",
+   "fantasyscotus_crowd_at_filing": "Affirm 5-4"
+  },
+  "25-246": {
+   "run_id": "20261128T234222Z_jouppi_opus55_claude",
+   "started_utc": "2026-11-28T23:42:22.646582Z",
+   "batch_submitted_utc": "2026-11-28T23:44:40.122990+00:00",
+   "batch_collected_utc": "2026-11-28T23:45:59.935475Z",
+   "batch_id": "msgbatch_01Sd5CSp3W5TJ8hQWJVmc7Kf",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-246_Jouppi.md",
+    "sha256": "e1563b00f021c87727471838a00ec6a76d6e43b3659215b1825863221dcdd714",
+    "approved_file_sha256": "2dd14f25722dca611a64f307c6e7e8471c3056a51cf012bd882ee3a52c7f570a",
+    "note": "The approved file in Dropbox carries a five-line RStudio export header (YAML block) added when the draft was opened for review; the harness reads the title from the first line, so the run used the file with those five lines removed. The approved file minus its first five lines hashes to packet.sha256; the published packet is that exact input."
+   },
+   "run_files_sha256": {
+    "run_log_json": "e85feb256a59578632c55d74a6a807fb37433db9d8c367c899bda55d641ed175",
+    "provider_results_jsonl": "640d1a813ce50415e25ef71a1f102475231e25423bcb5a1c70fafce01991a40b",
+    "forecast_table_csv": "5d065eace81604593e4dbcc7c20dc51c5a85d2ea14afb70091ee14fb06ef4039",
+    "artifact_sha256_json": "98d0ce678d5b23da2580f41e2ecac9134f67f931ef31d57dd53688c8f71053d0"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-11-29T19:37Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/)",
+   "fantasyscotus_crowd_at_filing": "Reverse 8-1"
+  }
+ },
+ "index": {
+  "version": "v3.1.1",
+  "chunks_sha256": "83b37cb2b31fd9d272ee1e5251a4914c8484d12445759ee8a500ae1eb34670a6",
+  "embeddings_sha256": "aa1cd5fd851338fea23113db79ed6f1c3e49f3abfd082105453ac6c03b21a89f",
+  "n_chunks": 37268,
+  "n_writings": 2977,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "encoder_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "evidence_window": "October Terms 1991-2024"
+ },
+ "retrieval": {
+  "k": 8,
+  "queries_per_case": 3,
+  "channel": "authored",
+  "max_term": 2024,
+  "quotas": "2 majority / 2 separate / rest by score, <=2 per prior case"
+ },
+ "notes": {
+  "25-183": "Standard alignment; petitioners (the university employees) lost below. The United States is amicus for respondents.",
+  "25-842": "Standard alignment; petitioners (the noncitizens) lost below. The Attorney General is the respondent, so a respondent vote is a vote for the government.",
+  "25-246": "Standard alignment; petitioner (the pilot whose aircraft was forfeited) lost below. The United States is amicus for respondent and shares its argument time."
+ },
+ "filed": "By Raymond Duch on FantasySCOTUS, 29 November 2026, 19:31-19:37 UTC, one case at a time, each saved once and verified by reload; no Justice listed as recused; crowd read immediately after saving (our entries included).",
+ "to_be_released_on_decision": "For each case, when the Court decides it: the saved prompts, retrieved passages (chunk ids and text), raw and parsed responses for all nine twins, which must hash to the values in SEALED_HASHES_2026-11-29.csv."
+}

@@ -145,5 +145,43 @@ item for after the sitting — exclusion by identifier and full title.
 This completes the November sitting: eleven cases filed before argument (four in October, seven in November), two run
 but unfiled and unscored. The December sitting opens on 30 November 2026.
 
+## Batch 5 — December sitting, part 1, filed 29 November 2026 before argument (scored)
+
+Crowther v. Board of Regents of the University System of Georgia (25-183, argued 30 November), Wassily v. Blanche
+(25-842, argued 30 November) and Jouppi v. Alaska (25-246, argued 1 December) were run on 28 November 2026 (23:41–23:47
+UTC; runs `20261128T234131Z_crowther_opus55_claude`, `20261128T234200Z_wassily_opus55_claude`,
+`20261128T234222Z_jouppi_opus55_claude`, executed by Laurenz Günther; same model, settings, index, harness 1.2 and
+template as batch 1; 27 of 27 responses valid, model identity consistent) and **filed on FantasySCOTUS by Raymond Duch
+on 29 November 2026, approximately 19:31–19:37 UTC**, one case at a time, each saved once and verified by reload, the
+day before the first argument. No Justice was listed as recused. Twins and filed entries: **Crowther Affirm 6–3**
+(Sotomayor, Kagan and Jackson reverse) — the first Affirm prediction since batch 1; **Wassily Affirm 5–4** (Sotomayor,
+Kagan, Gorsuch and Jackson reverse; Kagan's twin at 0.55, the closest call of the batch); **Jouppi Reverse 8–1** (Alito
+alone affirms). The crowd at filing, read immediately after our entries were saved and therefore including them, agrees
+with the twins on outcome and split in all three (`crowd_justices_2026-11-29.csv`). Files: `predictions_2026-11-29.csv`,
+`outcomes_2026-11-29.csv`, `crowd_justices_2026-11-29.csv`, `packets/OT2026_25-183_Crowther.md`,
+`packets/OT2026_25-842_Wassily.md`, `packets/OT2026_25-246_Jouppi.md`, `sealed/RUN_RECORD_2026-11-29.json`,
+`sealed/SEALED_HASHES_2026-11-29.csv`, `filing_screenshots/2026-11-29_batch5/`.
+
+The fourth case of the week, Viramontes v. Cook County (25-238, consolidated with Grant v. Higgins, 25-566, argued
+2 December; listed on FantasySCOTUS under 25-238 only), was prepared with the other three but its run folder had not
+been delivered when this part was filed; it is added as part 2 of this batch when run and filed, before its argument,
+or recorded as unfiled and unscored if not.
+
+Alignment is conventional in all three (each petitioner lost below). In Wassily the Attorney General is the respondent,
+so a respondent vote is a vote for the government. The United States is amicus for respondents in Crowther and for
+respondent in Jouppi.
+
+Packet digests. The packet files approved on 23 November carry a five-line RStudio export header (a YAML block added
+when the drafts were opened for review); the harness reads the case title from the first line, so the runs used the
+files with those five lines removed, and `RUN_RECORD_2026-11-29.json` records both digests (approved file, and the
+header-stripped input the twins read). The published packets are the exact inputs; the approved file minus its first
+five lines hashes to the published digest. From batch 6 the deposit checklist requires the first line of the approved
+file to be the packet heading.
+
+Retrieval notes. (1) The first query was the question presented itself in all three cases. (2) Title-exclusion tokens
+were two-word in every case (Crowther/Regents, Wassily/Blanche, Jouppi/Alaska), and the harness excludes only titles
+containing all tokens, so no broad exclusion arose; the builder item from November stays with harness 1.3 for next
+Term, harness 1.2 being held fixed through this Term by decision of 24 November.
+
 ---
 Content © 2026 Raymond Duch and Laurenz Günther; released under CC BY 4.0. Research commentary, not legal advice.
