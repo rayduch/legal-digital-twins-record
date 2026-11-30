@@ -1,0 +1,78 @@
+{
+ "batch": "December 2026 sitting, batch 5, part 2: Viramontes v. Cook County 25-238, consolidated with Grant v. Higgins 25-566 (FantasySCOTUS lists the pair under 25-238 only). Part 1 (Crowther, Wassily, Jouppi) is RUN_RECORD_2026-11-29.json.",
+ "status": "RUN ON 2026-11-28 (ONE JUSTICE RE-RUN 2026-11-29), FILED ON FANTASYSCOTUS 2026-11-30 BEFORE ARGUMENT (2 DECEMBER 2026), SCORED",
+ "runs": {
+  "25-238": {
+   "run_id": "20261128T234243Z_viramontes_opus55_claude",
+   "started_utc": "2026-11-28T23:42:43.869490Z",
+   "batch_submitted_utc": "2026-11-28T23:44:41.173872+00:00",
+   "batch_collected_utc": "2026-11-29T20:28:26.364111Z",
+   "batch_id": "msgbatch_012HeELjVAHLMLR3yydhMP2g",
+   "rerun": {
+    "justice": "Alito",
+    "reason": "first answer lacked the required speculation field (harness: missing_field:speculation)",
+    "rerun_batch_id": "msgbatch_01JEqaXXxg7JkmaxXt4ampsG",
+    "rerun_submitted_utc": "2026-11-29T20:26:34.474192+00:00",
+    "rerun_ended_utc": "2026-11-29T20:27:37.152114+00:00",
+    "first_response_id": "msg_011ChWDVE4B4YRNBU1MqYD9K",
+    "rerun_response_id": "msg_011ChXrAiwmSCaTsxu6QCgWS",
+    "request_identical": true,
+    "first_answer": "petitioner / reverse, p_petitioner 0.95, confidence 0.93, no speculation field (kept in the sealed run folder, rerun_alito/)",
+    "rerun_answer": "petitioner / reverse, p_petitioner 0.95, confidence 0.93, speculation 0.25",
+    "note": "The harness requires all nine answers to be valid before a bench summary is produced; the invalid first answer was discarded under the rule set on 29 November and the identical request was resubmitted once. The vote did not change. The sealed hashes below are those of the re-run answer; the first answer's hashes are in the run folder's RERUN_RECORD.json."
+   },
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-238_Viramontes_Grant.md",
+    "sha256": "486c4d26730d678a00b27252ea0f13ff55f3f4b9be2aca8d210b730bf888e343",
+    "approved_file_sha256": "a6d9076eb428666d4cf2b8edfbc6d8d43519c5a4a878124f6542998e1aba197f",
+    "note": "The approved file in Dropbox carries a five-line RStudio export header (YAML block) added when the draft was opened for review; the harness reads the title from the first line, so the run used the file with those five lines removed. The approved file minus its first five lines hashes to packet.sha256; the published packet is that exact input."
+   },
+   "run_files_sha256": {
+    "run_log_json": "3f156234b5c6196ad6a61f127266298c061ce82de66acbfa8089ddcf8b22dd27",
+    "provider_results_jsonl": "25fbe852a27f9c6dc0b1a9539a19e5bc2bf511c2f4693d38df59e786fbd618e4",
+    "forecast_table_csv": "3f1aa4bc751682e3ed456cfd4ed42e1513e916b3da987adca657c2c6e32c6a68",
+    "artifact_sha256_json": "254262fe862ec5f8aa86f8d1dcf31259b5c8eb35dd317d7c55b43789faddc94e",
+    "rerun_record_json": "2fda5c851fbd4ca8a05c8297605587da90572f70e0c28b34502c6601637e5e88"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-11-30T09:42Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/2026-11-30_batch5_part2/)",
+   "fantasyscotus_crowd_at_filing": "Reverse 6-3"
+  }
+ },
+ "index": {
+  "version": "v3.1.1",
+  "chunks_sha256": "83b37cb2b31fd9d272ee1e5251a4914c8484d12445759ee8a500ae1eb34670a6",
+  "embeddings_sha256": "aa1cd5fd851338fea23113db79ed6f1c3e49f3abfd082105453ac6c03b21a89f",
+  "n_chunks": 37268,
+  "n_writings": 2977,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "encoder_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "evidence_window": "October Terms 1991-2024"
+ },
+ "retrieval": {
+  "k": 8,
+  "queries_per_case": 3,
+  "channel": "authored",
+  "max_term": 2024,
+  "quotas": "2 majority / 2 separate / rest by score, <=2 per prior case"
+ },
+ "notes": {
+  "25-238": "Standard alignment; petitioners (the rifle owners challenging the Cook County and Illinois bans) lost below in the Seventh Circuit. A petitioner vote is a vote to reverse; the twins place the three Democratic appointees in dissent. The packet's two case_id_exclude keys were separated by a semicolon and the harness splits on commas, so they were logged as one key; no effect, since the index stops at Term 2024."
+ },
+ "filed": "By Raymond Duch on FantasySCOTUS, 30 November 2026, about 09:42 UTC, saved once and verified by reload; no Justice listed as recused; crowd read immediately after saving (our entry included).",
+ "to_be_released_on_decision": "When the Court decides the case: the saved prompts, retrieved passages (chunk ids and text), raw and parsed responses for all nine twins (and the discarded first Alito answer), which must hash to the values in SEALED_HASHES_2026-11-30.csv and RERUN_RECORD.json."
+}

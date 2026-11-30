@@ -165,7 +165,7 @@ with the twins on outcome and split in all three (`crowd_justices_2026-11-29.csv
 The fourth case of the week, Viramontes v. Cook County (25-238, consolidated with Grant v. Higgins, 25-566, argued
 2 December; listed on FantasySCOTUS under 25-238 only), was prepared with the other three but its run folder had not
 been delivered when this part was filed; it is added as part 2 of this batch when run and filed, before its argument,
-or recorded as unfiled and unscored if not.
+or recorded as unfiled and unscored if not. (Filed as part 2 on 30 November; see the next section.)
 
 Alignment is conventional in all three (each petitioner lost below). In Wassily the Attorney General is the respondent,
 so a respondent vote is a vote for the government. The United States is amicus for respondents in Crowther and for
@@ -182,6 +182,34 @@ Retrieval notes. (1) The first query was the question presented itself in all th
 were two-word in every case (Crowther/Regents, Wassily/Blanche, Jouppi/Alaska), and the harness excludes only titles
 containing all tokens, so no broad exclusion arose; the builder item from November stays with harness 1.3 for next
 Term, harness 1.2 being held fixed through this Term by decision of 24 November.
+
+## Batch 5 — December sitting, part 2, filed 30 November 2026 before argument (scored)
+
+Viramontes v. Cook County (25-238, consolidated with Grant v. Higgins, 25-566; argued 2 December; listed on
+FantasySCOTUS under 25-238 only) was run with the other three cases on 28 November 2026 (submitted 23:44 UTC; run
+`20261128T234243Z_viramontes_opus55_claude`, batch `msgbatch_012HeELjVAHLMLR3yydhMP2g`, executed by Laurenz Günther;
+same model, settings, index, harness 1.2 and template as part 1). One of the nine first answers (Alito's) came back
+without the required speculation field, so the harness refused to produce a bench summary; under the rule set that
+day, the identical request was resubmitted once on 29 November (batch `msgbatch_01JEqaXXxg7JkmaxXt4ampsG`, 20:26–20:27
+UTC) and the invalid first answer was discarded. The vote and probability did not change (petitioner / reverse,
+0.95 both times); both answers are kept in the sealed run folder and `RUN_RECORD_2026-11-30.json` records both
+response ids. The case was **filed on FantasySCOTUS by Raymond Duch on 30 November 2026, approximately 09:42 UTC**,
+saved once and verified by reload, two days before argument. No Justice was listed as recused. Twins and filed entry:
+**Reverse 6–3** (Sotomayor, Kagan and Jackson affirm; Kavanaugh and Barrett concur separately, Sotomayor and Jackson
+dissent, on the twins' own account). The crowd at filing, read immediately after our entry was saved and therefore
+including it, is also Reverse 6–3 with the same three Justices in dissent (`crowd_justices_2026-11-30.csv`). Files:
+`predictions_2026-11-30.csv`, `outcomes_2026-11-30.csv`, `crowd_justices_2026-11-30.csv`,
+`packets/OT2026_25-238_Viramontes_Grant.md`, `sealed/RUN_RECORD_2026-11-30.json`,
+`sealed/SEALED_HASHES_2026-11-30.csv`, `filing_screenshots/2026-11-30_batch5_part2/`.
+
+Alignment is conventional (the petitioners, who challenge the Cook County and Illinois bans, lost below in the Seventh
+Circuit). The packet digest note of part 1 applies: the approved file minus its five-line export header hashes to the
+published packet, which is the exact input the twins read. One retrieval note: the packet's two case-identifier
+exclusions were separated by a semicolon and the harness splits on commas, so they were logged as one key; this had no
+effect, because the index ends at Term 2024 and neither case is in it, and it is on the harness 1.3 list.
+
+With part 2 the December sitting's first week is complete: four cases run, four filed before argument, all scored
+when decided.
 
 ---
 Content © 2026 Raymond Duch and Laurenz Günther; released under CC BY 4.0. Research commentary, not legal advice.

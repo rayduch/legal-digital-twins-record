@@ -1,0 +1,10 @@
+docket,case,argued,justice,twin_vote,p_petitioner,disposition,fantasyscotus_entry,filed_2026-11-30,note
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Roberts,petitioner,0.62,reverse,Reverse,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Thomas,petitioner,0.97,reverse,Reverse,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Alito,petitioner,0.95,reverse,Reverse,yes,re-run (first answer lacked the speculation field; same vote and p_petitioner)
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Sotomayor,respondent,0.04,affirm,Affirm,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Kagan,respondent,0.1,affirm,Affirm,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Gorsuch,petitioner,0.88,reverse,Reverse,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Kavanaugh,petitioner,0.9,reverse,Reverse,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Barrett,petitioner,0.7,reverse,Reverse,yes,
+25-238,"Viramontes v. Cook County (consolidated with Grant v. Higgins, 25-566)",2026-12-02,Jackson,respondent,0.04,affirm,Affirm,yes,
