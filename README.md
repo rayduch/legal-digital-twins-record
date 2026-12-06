@@ -211,5 +211,48 @@ effect, because the index ends at Term 2024 and neither case is in it, and it is
 With part 2 the December sitting's first week is complete: four cases run, four filed before argument, all scored
 when decided.
 
+## Batch 6 — December sitting, second week, filed 6 December 2026 before argument (scored)
+
+International Partners for Ethical Care v. Ferguson (25-840, argued 7 December), Republican National Committee v. Mi
+Familia Vota (25-1017, argued 8 December), Department of Homeland Security v. D. V. D. (26-426, argued 9 December) and
+Grand v. City of University Heights (25-965, argued 9 December) were run on 5 December 2026 (batches submitted 16:50–16:51
+UTC and collected 16:52 UTC; runs `20261205T164027Z_ipec_opus55_claude`, `20261205T164140Z_rnc_opus55_claude`,
+`20261205T164754Z_dvd_opus55_claude`, `20261205T164904Z_grand_opus55_claude`, executed by Laurenz Günther; same model,
+settings, index, harness 1.2 and template as batch 1; 36 of 36 responses valid, one submission per case, no re-runs,
+model identity consistent) and **filed on FantasySCOTUS by Raymond Duch on 6 December 2026, approximately 05:40–05:46
+UTC**, one case at a time, each saved once and verified by reload, the day before the first argument. No Justice was
+listed as recused. Twins and filed entries: **IPEC Reverse 5–4** (Barrett joins Sotomayor, Kagan and Jackson for the
+State; her twin at 0.42 is the closest call of the batch); **RNC Reverse 6–3**; **D.V.D. Reverse 6–3**; **Grand Reverse
+9–0** (eight twins would vacate and remand on ripeness, Thomas would reverse outright; "vacate and remand" is filed as
+Reverse). The crowd at filing, read immediately after our entries were saved and therefore including them, agrees on
+outcome in three cases (and on the split in RNC and D.V.D.; in IPEC it has Barrett reversing, 6–3) and **disagrees in
+Grand, where a small crowd stands at Affirm 6–3** — the first outcome disagreement between twins and crowd this Term
+(`crowd_justices_2026-12-06.csv`). Files: `predictions_2026-12-06.csv`, `outcomes_2026-12-06.csv`,
+`crowd_justices_2026-12-06.csv`, `packets/OT2026_25-840_IPEC.md`, `packets/OT2026_25-1017_RNC.md`,
+`packets/OT2026_26-426_DVD.md`, `packets/OT2026_25-965_Grand.md`, `sealed/RUN_RECORD_2026-12-06.json`,
+`sealed/SEALED_HASHES_2026-12-06.csv`, `filing_screenshots/2026-12-06_batch6/`.
+
+Alignment is conventional in all four (each petitioner lost below). In RNC the United States is a respondent of record
+that supports the petitioner; the respondents for scoring are the plaintiffs below (Mi Familia Vota et al.). The United
+States is amicus for petitioners in IPEC and Grand. Mootness or dismissal arguments are pending in IPEC and Grand; a case
+dismissed is unscored under the rule.
+
+Packets. The approved files are the run inputs this time (first line is the packet heading; no export header), so the
+digests in `RUN_RECORD_2026-12-06.json` are those of the files approved on 5 December. The packets were approved two days
+behind the planned schedule and reached the executor by email the same afternoon because the record owner's Dropbox was
+over quota and not syncing; the run folders were retrieved from dropbox.com and verified from the downloaded copies.
+
+Hold-out. No decision or order of this Court from October Term 2025 is named or described in any packet, although the
+parties rely on several; in D.V.D. the Court's interim orders in the same litigation are stated as procedural facts
+without attribution and the recorded vote on the September 2026 stay is omitted.
+
+Retrieval notes. (1) The first query was the question presented itself in all four cases (in D.V.D., the Court's own
+first question). (2) Title-exclusion tokens were two-word in IPEC, RNC and Grand. **In D.V.D. the harness derived a
+single token, "Homeland"**, so every prior case with "Homeland" in its title — DHS v. Thuraissigiam, DHS v. Regents and
+others the parties rely on — was excluded from retrieval for all nine twins. This keeps out the interim-order writings in
+this litigation, as the hold-out requires, but also narrows the evidence the twins saw; it is recorded here and in the
+run record, left unchanged (harness 1.2 is held fixed through the Term), and added to the harness 1.3 list with the
+November builder items (exclusion by case identifier or full title rather than by title tokens).
+
 ---
 Content © 2026 Raymond Duch and Laurenz Günther; released under CC BY 4.0. Research commentary, not legal advice.

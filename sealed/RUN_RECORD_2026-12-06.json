@@ -1,0 +1,191 @@
+{
+ "batch": "December 2026 sitting, batch 6 (second argument week): IPEC v. Ferguson 25-840, RNC v. Mi Familia Vota 25-1017, DHS v. D.V.D. 26-426, Grand v. University Heights 25-965",
+ "status": "RUN ON 2026-12-05, FILED ON FANTASYSCOTUS 2026-12-06 BEFORE ARGUMENT (7-9 DECEMBER 2026), SCORED",
+ "runs": {
+  "25-840": {
+   "run_id": "20261205T164027Z_ipec_opus55_claude",
+   "started_utc": "2026-12-05T16:40:27.161842Z",
+   "batch_submitted_utc": "2026-12-05T16:50:30.466374+00:00",
+   "batch_collected_utc": "2026-12-05T16:52:19.854404Z",
+   "batch_id": "msgbatch_011oA8nr3EV6XjrCFXSPXvsV",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-840_IPEC.md",
+    "sha256": "57e1b5fa5d327f01989b6975d541d4ed3f093caaccf9905867d2acbfbe021a02",
+    "approved_file_sha256": "57e1b5fa5d327f01989b6975d541d4ed3f093caaccf9905867d2acbfbe021a02",
+    "note": "The approved file is the run input; no export header this batch (first line is the packet heading)."
+   },
+   "exclude_title_tokens": [
+    "International",
+    "Ferguson"
+   ],
+   "run_files_sha256": {
+    "run_log_json": "73f9920969c57aa4a80f3b448c9fed925c962c7e24df0e0c076a50ca9ee4039c",
+    "provider_results_jsonl": "6ffa7de21014bb92e0d140271ec0718e81bc3d4314bf4cdee982656269538f4b",
+    "forecast_table_csv": "a03c87006ac433b21f5ef265135b5ee96ce4609d129ebb77e937ac25c8d30b49",
+    "artifact_sha256_json": "57278ea08b0bd6695c37482b88522b79ec8c81aa7829c1114f8db6c32c726c87"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-12-06T05:40Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/2026-12-06_batch6/)",
+   "fantasyscotus_crowd_at_filing": "Reverse 6-3"
+  },
+  "25-1017": {
+   "run_id": "20261205T164140Z_rnc_opus55_claude",
+   "started_utc": "2026-12-05T16:41:40.871450Z",
+   "batch_submitted_utc": "2026-12-05T16:50:36.918563+00:00",
+   "batch_collected_utc": "2026-12-05T16:52:22.916261Z",
+   "batch_id": "msgbatch_01SK7VRJBFxsQKojpVLr1tho",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-1017_RNC.md",
+    "sha256": "ef5302d3b63e7dbb496915dc818edf45d3054c5f628f6b0fe282f6e72c44ca38",
+    "approved_file_sha256": "ef5302d3b63e7dbb496915dc818edf45d3054c5f628f6b0fe282f6e72c44ca38",
+    "note": "The approved file is the run input; no export header this batch (first line is the packet heading)."
+   },
+   "exclude_title_tokens": [
+    "Republican",
+    "Familia"
+   ],
+   "run_files_sha256": {
+    "run_log_json": "0c970375d14bbe76fd170d93aa18c93a561ca631b4b63b67e400cab7b3cad99a",
+    "provider_results_jsonl": "8a09128922d640cb43e943f2b70ca4bbb2f09179c1fcbb1f6bf81287d639aaed",
+    "forecast_table_csv": "7d2d25c2d17fc9c386239da78ee57b6cf9cb2b1b58dc6c41b808f0c6d3702cfc",
+    "artifact_sha256_json": "87a3f61f737d74987327d73ec3bd46499c876d2b5adeffd277b1c8efab7bd5a5"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-12-06T05:43Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/2026-12-06_batch6/)",
+   "fantasyscotus_crowd_at_filing": "Reverse 6-3"
+  },
+  "26-426": {
+   "run_id": "20261205T164754Z_dvd_opus55_claude",
+   "started_utc": "2026-12-05T16:47:54.538333Z",
+   "batch_submitted_utc": "2026-12-05T16:50:41.652877+00:00",
+   "batch_collected_utc": "2026-12-05T16:52:29.026903Z",
+   "batch_id": "msgbatch_01JVFmcSYAuecCUxkhqx7PZ3",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_26-426_DVD.md",
+    "sha256": "5fef6fbdfc7b767562bfda3557400c623f637fd9dedd6af4f5c7637a97636ef7",
+    "approved_file_sha256": "5fef6fbdfc7b767562bfda3557400c623f637fd9dedd6af4f5c7637a97636ef7",
+    "note": "The approved file is the run input; no export header this batch (first line is the packet heading)."
+   },
+   "exclude_title_tokens": [
+    "Homeland"
+   ],
+   "run_files_sha256": {
+    "run_log_json": "21b00c52a5a0ad22627bd845f93b664c99162ac11f28c260165409dc2bce64b2",
+    "provider_results_jsonl": "3eba2ddde33b069af700cc7ac5a285ff9dd5451721c2e0ac5537d8e6af1fb3e1",
+    "forecast_table_csv": "b9b483b57e86db3aee32f71a1c61cf25478a81265da0af898a1a6d0efdd8f9f2",
+    "artifact_sha256_json": "b0e78fb76578b1e7aa4b4280dcb9810a49ad8af836967c7bbbeb3810ddb92797"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-12-06T05:45Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/2026-12-06_batch6/)",
+   "fantasyscotus_crowd_at_filing": "Reverse 6-3"
+  },
+  "25-965": {
+   "run_id": "20261205T164904Z_grand_opus55_claude",
+   "started_utc": "2026-12-05T16:49:04.012277Z",
+   "batch_submitted_utc": "2026-12-05T16:50:51.326655+00:00",
+   "batch_collected_utc": "2026-12-05T16:52:32.459567Z",
+   "batch_id": "msgbatch_01BtovkaZgPufZt6tRW2s8DN",
+   "harness_version": "1.2",
+   "prompt_template": "twin_prompt_v1_1.md",
+   "prompt_template_sha256": "13acc96ffe70976ef5c305d78fc06f052c45806ad20fda18b5220d3eaac24ec0",
+   "model_requested": "claude-opus-5-5",
+   "model_returned": "claude-opus-5-5",
+   "model_consistent": true,
+   "settings": {
+    "thinking": {
+     "type": "adaptive"
+    },
+    "effort": "medium",
+    "max_tokens": 4000,
+    "temperature": "omitted (API default)"
+   },
+   "packet": {
+    "file": "packets/OT2026_25-965_Grand.md",
+    "sha256": "9d24765a25b3c2268be48ef61fdf9f83cefaa934103758d0b97561acbc1ce236",
+    "approved_file_sha256": "9d24765a25b3c2268be48ef61fdf9f83cefaa934103758d0b97561acbc1ce236",
+    "note": "The approved file is the run input; no export header this batch (first line is the packet heading)."
+   },
+   "exclude_title_tokens": [
+    "Grand",
+    "University"
+   ],
+   "run_files_sha256": {
+    "run_log_json": "eb9f5bbb4b9cff60da37906f56ea0fe22eab09dca5473b0a46122e2a9241b4a5",
+    "provider_results_jsonl": "a3525949bbb8c0a4b6315caa89926d7aeea2f3d09d437b1fdcae3b4974a901d4",
+    "forecast_table_csv": "24e6593b70fa5a2fab5a88757aaad483a54aa07dcf9e33e99ff77af03d70c09f",
+    "artifact_sha256_json": "b43194c1eb40c1f02c6cef0aae89a79bea5aa57c3c69f3263d866979d772cf52"
+   },
+   "executed_by": "Laurenz Günther",
+   "filed_utc": "2026-12-06T05:46Z (approx.; saved once by Raymond Duch; screenshot in filing_screenshots/2026-12-06_batch6/)",
+   "fantasyscotus_crowd_at_filing": "Affirm 6-3"
+  }
+ },
+ "index": {
+  "version": "v3.1.1",
+  "chunks_sha256": "83b37cb2b31fd9d272ee1e5251a4914c8484d12445759ee8a500ae1eb34670a6",
+  "embeddings_sha256": "aa1cd5fd851338fea23113db79ed6f1c3e49f3abfd082105453ac6c03b21a89f",
+  "n_chunks": 37268,
+  "n_writings": 2977,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "encoder_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "evidence_window": "October Terms 1991-2024"
+ },
+ "retrieval": {
+  "k": 8,
+  "queries_per_case": 3,
+  "channel": "authored",
+  "max_term": 2024,
+  "quotas": "2 majority / 2 separate / rest by score, <=2 per prior case"
+ },
+ "notes": {
+  "25-840": "Standard alignment; petitioners (parents and organisations) lost below on standing. The United States is amicus for petitioners. Four of the five petitioner votes are 'vacate and remand', filed as Reverse.",
+  "25-1017": "Standard alignment; petitioner (the RNC, intervenor-defendant below) lost on both questions. The United States is a respondent of record supporting petitioner; respondents for scoring are the plaintiffs below (Mi Familia Vota et al.).",
+  "26-426": "Standard alignment; the Government (petitioner) lost below. Retrieval note: the harness derived a single title-exclusion token, 'Homeland', so every prior case with 'Homeland' in its title (DHS v. Thuraissigiam, DHS v. Regents and others) was excluded from retrieval for all nine twins. This keeps out the interim-order writings in this litigation, as the hold-out requires, but also narrows the evidence; recorded here, unchanged (harness 1.2 fixed through the Term), listed for harness 1.3 with the November builder items.",
+  "25-965": "Standard alignment; petitioner (the homeowner) lost below on ripeness. The United States is amicus for petitioner. Eight of nine petitioner votes are 'vacate and remand', filed as Reverse. First case this Term where the twins (Reverse 9-0) and the crowd at filing (Affirm 6-3, small crowd) disagree on outcome."
+ },
+ "process_note": "Packets were approved on 5 December and reached the executor by email the same afternoon (the record owner's Dropbox was over quota and not syncing); the executor's run folders were retrieved from dropbox.com and verified from the downloaded copies. The packet hashes in the run logs equal the approved files.",
+ "filed": "By Raymond Duch on FantasySCOTUS, 6 December 2026, 05:40-05:46 UTC, one case at a time, each saved once and verified by reload; no Justice listed as recused; crowd read immediately after saving (our entries included).",
+ "to_be_released_on_decision": "For each case, when the Court decides it: the saved prompts, retrieved passages (chunk ids and text), raw and parsed responses for all nine twins, which must hash to the values in SEALED_HASHES_2026-12-06.csv."
+}
